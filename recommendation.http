@@ -1,0 +1,4 @@
+GET http://localhost:5081/recommendation
+
+###
+GET http://localhost:5081/recommendation/1
