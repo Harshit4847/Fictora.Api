@@ -1,0 +1,103 @@
+# ---------------------------------------------------------------------------
+# Build output
+# ---------------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww]in32/
+[Pp]ublish/
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.cache
+*.ilk
+*.lib
+*.exp
+*.obj
+*.o
+*.so
+*.dylib
+*.nupkg
+*.snupkg
+
+# ---------------------------------------------------------------------------
+# Rider / Visual Studio / VS Code
+# ---------------------------------------------------------------------------
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.sln.iml
+
+# ---------------------------------------------------------------------------
+# Test / coverage results
+# ---------------------------------------------------------------------------
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+TestResults/
+
+# ---------------------------------------------------------------------------
+# NuGet
+# ---------------------------------------------------------------------------
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+**/[Pp]ackages/*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ---------------------------------------------------------------------------
+# EF Core migrations bundles / local tooling
+# ---------------------------------------------------------------------------
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ---------------------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------------------
+# Local overrides that may hold real credentials. Commit the tracked
+# appsettings*.json templates only; never commit these.
+appsettings.*.local.json
+appsettings.Local.json
+.env
+.env.*
+!.env.example
+secrets.json
+*.pfx
+*.p12
+*.snk
+
+# ---------------------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
